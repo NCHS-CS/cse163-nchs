@@ -75,6 +75,7 @@ project:
         - file: classwork/cw-best-fit.ipynb
         - file: classwork/cw-ethics.ipynb
         - file: classwork/ml-feature-importance.ipynb
+        - file: classwork/ml-bakeoff/ml-model-bakeoff.ipynb
         - file: classwork/ml-classification/ml-classification.ipynb
         - title: XGBoost
           children:
