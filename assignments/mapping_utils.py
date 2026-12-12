@@ -26,7 +26,11 @@ def assert_patches_allclose(actual_patches, ax=MockAxes(), num_colors=None, laye
         elif layer > 0:
             layer_information += " which is expected to be the foreground"
 
+    # plot() normalizes geometries before drawing (geopandas >= 1.0), so do the same here
+    kwargs["geoms"] = kwargs["geoms"].normalize()
     expected_patches = _plot_polygon_collection(ax=ax, **kwargs)
+    if len(expected_patches.get_paths()) != len(actual_patches.get_paths()):
+        raise AssertionError(f"wrong selection{layer_information}")
     for expected, actual in zip(expected_patches.get_paths(), actual_patches.get_paths()):
         try:
             np.testing.assert_allclose(expected.vertices, actual.vertices)
