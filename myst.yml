@@ -67,6 +67,7 @@ project:
         - file: classwork/machine-learning.ipynb
         - file: classwork/geospatial-data.ipynb
         - file: classwork/dissolve-join.ipynb
+        - file: classwork/geopandas-review.ipynb
         - file: classwork/object-oriented-programming.ipynb
         - file: classwork/efficiency/classwork-efficiency.ipynb
         - file: classwork/edge-detect-duckie/edge-detection-duckie.ipynb
@@ -107,7 +108,6 @@ project:
         - file: visualizations/lineplots.md
         - file: visualizations/curve_of_best_fit.md
         - file: visualizations/case_study_dist.md
-        - file: visualizations/geospatial.md
     - title: Machine Learning
       file: machine-learning/index.md
       children:
